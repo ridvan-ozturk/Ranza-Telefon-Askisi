@@ -15,6 +15,10 @@ Ranzanın üst katında yatarken telefonu koyacak güvenli bir yer olmadığı i
 - **Vidasız kurulum:** Kanca yapısı doğrudan ranza kenar borusuna asılır.
 - **Şarj edilebilir:** Haznenin altındaki slot şeklindeki kablo deliği, telefon askıdayken şarj kablosunun geçmesini sağlar.
 
+## Baskıdan önce
+
+Kanca açıklığını ranza borusunun dış çapıyla, haznenin iç ölçülerini kılıflı telefonla karşılaştır. 90 mm gövdenin dış genişliğidir. Gerekli uyarlamalardan sonra Inventor modelini milimetre birimiyle STL olarak dışa aktar.
+
 ## Modelleme adımları
 
 1. Ana gövde: dikdörtgen sketch, **7 mm** extrude (ranzaya yaslanan destek)
@@ -29,8 +33,8 @@ Model ağacında Sketch, Extrude, Shell, Rib, Fillet, Chamfer, WorkPlane ve Slot
 
 | Yol | Açıklama |
 |---|---|
-| `cad/Ranza_Telefon_Askisi.ipt` | Inventor parça dosyası |
-| `rapor/` | Proje raporu (PDF ve DOCX) |
+| [Ranza_Telefon_Askisi.ipt](cad/Ranza_Telefon_Askisi.ipt) | Inventor parça dosyası |
+| [PDF](rapor/Ranza%20Telefon%20Askisi%20Proje%20Raporu.pdf) · [DOCX](rapor/VIZE%20Ranza%20Telefon%20Askisi%20Proje%20Raporu.DOCX) | Proje raporu (PDF ve DOCX) |
 
 ## Ders
 
