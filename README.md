@@ -1,6 +1,6 @@
-# Ranza Telefon Askısı
+# Ranza için telefon askısı
 
-Ranzanın üst katında yatarken telefonu koyacak güvenli bir yer olmadığı için tasarlandı: ranza borusuna direkt asılan, vidasız ve **tek parça** bir telefon askısı. Autodesk Inventor ile modellendi, 3D baskı için tasarlandı.
+Üst ranzada yatarken telefonu koyacak yer bulamıyordum. Bilgisayar Destekli Çizim dersinde bunun için ranza borusuna asılan bir telefon askısı çizdim. Autodesk Inventor’da tek parça olarak modelledim, böylece takmak için vida gerekmiyor.
 
 | Inventor modeli | Ranzaya asılmış hali |
 |---|---|
@@ -8,26 +8,21 @@ Ranzanın üst katında yatarken telefonu koyacak güvenli bir yer olmadığı i
 
 ![Telefon takılı](images/ranza_photo2.jpg)
 
-## Neden böyle tasarlandı
+## Ölçüleri nasıl aldım?
 
-- **Gerçek ölçülerle:** Ranza borusunun çapı ve telefonun kılıflı hali kumpasla ölçüldü, model buna göre çizildi.
-- **Güvenlik:** Telefon sarsıntıda düşmesin diye hazne derin tutuldu (90 mm genişlik, telefona rahat sığacak tolerans).
-- **Vidasız kurulum:** Kanca yapısı doğrudan ranza kenar borusuna asılır.
-- **Şarj edilebilir:** Haznenin altındaki slot şeklindeki kablo deliği, telefon askıdayken şarj kablosunun geçmesini sağlar.
+Önce kumpasla ranza borusunun çapını ölçtüm. Telefonu da kılıfıyla ölçtüm. Telefonun kolayca düşmemesi için hazneyi derin tuttum. Alttaki açıklıktan da şarj kablosu geçiyor.
 
-## Baskıdan önce
+## Inventor’da nasıl çizdim?
 
-Kanca açıklığını ranza borusunun dış çapıyla, haznenin iç ölçülerini kılıflı telefonla karşılaştır. 90 mm gövdenin dış genişliğidir. Gerekli uyarlamalardan sonra Inventor modelini milimetre birimiyle STL olarak dışa aktar.
+1. Ranzaya yaslanan dikdörtgen gövdeyi `Extrude` ile 7 mm kalınlığa getirdim.
+2. Ön tarafa telefonun gireceği hazneyi ekledim. `Shell` ile içini boşaltıp duvarları 3 mm bıraktım.
+3. Yan görünüşte borunun ölçüsüne göre kancayı çizdim ve gövde boyunca 90 mm uzattım.
+4. Şarj kablosu için `Slot` ile çizdiğim kısmı kestim.
+5. Kancayla gövdenin birleştiği yere `WorkPlane` ve `Rib` ile destek ekledim. Kenarları `Fillet` ve `Chamfer` ile düzelttim.
 
-## Modelleme adımları
+## Kendin basmak istersen
 
-1. Ana gövde: dikdörtgen sketch, **7 mm** extrude (ranzaya yaslanan destek)
-2. Hazne: ön yüzeyde sketch + extrude, ardından **Shell** ile içi boşaltıldı (**3 mm** duvar)
-3. Kanca: yan kenarda boru çapına göre sketch, gövde genişliği (90 mm) kadar extrude
-4. Kablo deliği: **Slot** profili, extrude cut
-5. Sağlamlaştırma: kanca ile gövde arasına **WorkPlane** üzerinde **Rib** (yük altında esnemesin), **Fillet** (telefon çizilmesin, baskıda gerilme azalsın) ve **Chamfer**
-
-Model ağacında Sketch, Extrude, Shell, Rib, Fillet, Chamfer, WorkPlane ve Slot dahil 10'dan fazla işlem var.
+Çizimdeki **90 mm gövdenin dış genişliği**. Baskıdan önce kendi telefonunun kılıflı ölçülerini haznenin içiyle, borunun çapını da kanca açıklığıyla karşılaştır. Depoya Inventor dosyasını koydum. Ölçüleri uyarladıktan sonra modeli milimetre cinsinden STL olarak dışa aktarabilirsin.
 
 ## Dosyalar
 
@@ -38,4 +33,4 @@ Model ağacında Sketch, Extrude, Shell, Rib, Fillet, Chamfer, WorkPlane ve Slot
 
 ## Ders
 
-Bilgisayar Destekli Çizim, Bursa Uludağ Üniversitesi TBMYO, Robotik ve Yapay Zeka (Nisan 2026).
+Bilgisayar Destekli Çizim, Bursa Uludağ Üniversitesi TBMYO, Robotik ve Yapay Zekâ (Nisan 2026).
