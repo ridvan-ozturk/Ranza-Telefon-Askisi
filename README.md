@@ -20,6 +20,12 @@
 4. Şarj kablosu için `Slot` ile çizdiğim kısmı kestim.
 5. Kancayla gövdenin birleştiği yere `WorkPlane` ve `Rib` ile destek ekledim. Kenarları `Fillet` ve `Chamfer` ile düzelttim.
 
+## Neleri geliştirirdim?
+
+İlk tasarımda gövdeyi ve telefon haznesini geniş tuttum. Bu yüzden askı biraz blok gibi duruyor. Özellikle arka yüzeyin ve yan duvarların bazı kısımları gereğinden fazla yer kaplıyor.
+
+Tekrar çizsem kancayı ve telefonu tutan yerleri koruyup geniş yüzeyleri küçültürdüm. Kenarları da biraz daha yuvarlatırdım. Böylece askı daha sade görünür ve baskıda daha az filament kullanarak maliyeti düşürmek mümkün olur. Yeni tasarımı basıp telefonun ve kancanın yerinde sağlam durduğunu kontrol ederdim.
+
 ## Kendin basmak istersen
 
 Çizimdeki **90 mm gövdenin dış genişliği**. Baskıdan önce kendi telefonunun kılıflı ölçülerini haznenin içiyle, borunun çapını da kanca açıklığıyla karşılaştır. Depoya Inventor dosyasını koydum. Ölçüleri uyarladıktan sonra modeli milimetre cinsinden STL olarak dışa aktarabilirsin.
